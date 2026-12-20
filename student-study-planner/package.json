@@ -1,0 +1,9 @@
+{
+  "name": "student-study-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly full-stack study planner using Node.js and browser JavaScript.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

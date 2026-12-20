@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+        <h1>Study Planner<span>.</span></h1>
+        <p class="subtitle">Make a plan. Take one step at a time.</p>
+      </div>
+      <div class="date-pill" id="today"></div>
+    </header>
+
+    <section class="stats">
+      <article class="stat-card"><span>Total tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span>Completed</span><strong id="doneCount">0</strong></article>
+      <article class="stat-card"><span>Remaining</span><strong id="remainingCount">0</strong></article>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">GET ORGANIZED</p><h2>Add a study task</h2></div>
+      </div>
+      <form id="taskForm">
+        <label for="taskTitle">What do you need to study?</label>
+        <input id="taskTitle" name="title" maxlength="120" placeholder="e.g. Revise Python functions" required>
+        <div class="form-bottom">
+          <div class="subject-wrap">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option>Python</option><option>Mathematics</option><option>Physics</option>
+              <option>Chemistry</option><option>English</option><option>General</option>
+            </select>
+          </div>
+          <button type="submit">＋ Add task</button>
+        </div>
+        <p class="message" id="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="tasks-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR PLAN</p><h2>Tasks</h2></div>
+        <span class="small-note">Saved automatically</span>
+      </div>
+      <div id="taskList" class="task-list">
+        <p class="empty">Loading your tasks…</p>
+      </div>
+    </section>
+    <footer>Built to help you understand how a website works.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
