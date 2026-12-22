@@ -5,5 +5,8 @@
   "description": "A beginner-friendly full-stack study planner using Node.js and browser JavaScript.",
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
   }
 }
